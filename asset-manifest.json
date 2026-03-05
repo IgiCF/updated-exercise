@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/IgiCF/updated-exercise.git/static/css/main.a41340ab.css",
-    "main.js": "/IgiCF/updated-exercise.git/static/js/main.042abbfd.js",
-    "static/js/453.d869776c.chunk.js": "/IgiCF/updated-exercise.git/static/js/453.d869776c.chunk.js",
-    "index.html": "/IgiCF/updated-exercise.git/index.html",
-    "main.a41340ab.css.map": "/IgiCF/updated-exercise.git/static/css/main.a41340ab.css.map",
-    "main.042abbfd.js.map": "/IgiCF/updated-exercise.git/static/js/main.042abbfd.js.map",
-    "453.d869776c.chunk.js.map": "/IgiCF/updated-exercise.git/static/js/453.d869776c.chunk.js.map"
+    "main.css": "/updated-exercise/static/css/main.a41340ab.css",
+    "main.js": "/updated-exercise/static/js/main.02551a26.js",
+    "static/js/453.d869776c.chunk.js": "/updated-exercise/static/js/453.d869776c.chunk.js",
+    "index.html": "/updated-exercise/index.html",
+    "main.a41340ab.css.map": "/updated-exercise/static/css/main.a41340ab.css.map",
+    "main.02551a26.js.map": "/updated-exercise/static/js/main.02551a26.js.map",
+    "453.d869776c.chunk.js.map": "/updated-exercise/static/js/453.d869776c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a41340ab.css",
-    "static/js/main.042abbfd.js"
+    "static/js/main.02551a26.js"
   ]
 }
